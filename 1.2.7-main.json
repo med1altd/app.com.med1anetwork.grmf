@@ -918,24 +918,6 @@
               "mediaRegex": ".*(\\.mp4|\\.m3u8|\\.webm|\\.mpd).*",
               "simulateClick": true
             }
-          ],          
-          "VidSrc": [
-            {
-              "startUrl": "https://vidsrc.sh/embed/movie/{TMDB_ID}",
-              "allowedHost": "vidsrc.sh",
-              "timeoutMs": 30000,
-              "mediaRegex": "https?://.+?\\.m3u8",
-              "simulateClick": true,
-              "clickSelector": "#play, .jw-bigplay, .vjs-big-play-button, button",
-              "clickDelayMs": 2000,
-              "blockPopups": true,
-              "allowIframe": true,
-              "headers": [
-                { "key": "Referer", "value": "https://vidsrc.sh/" },
-                { "key": "Origin", "value": "https://vidsrc.sh" }
-              ],
-              "headersRequired": true
-            }
           ],
           "VidFast": [
             {
@@ -953,6 +935,24 @@
                   "key": "Origin",
                   "value": "https://vidfast.pro"
                 }
+              ],
+              "headersRequired": true
+            }
+          ],
+          "VidSrc": [
+            {
+              "startUrl": "https://vidsrc.sh/embed/movie/{TMDB_ID}",
+              "allowedHost": "vidsrc.sh",
+              "timeoutMs": 30000,
+              "mediaRegex": "https?://.+?\\.m3u8",
+              "simulateClick": true,
+              "clickSelector": "#play, .jw-bigplay, .vjs-big-play-button, button",
+              "clickDelayMs": 2000,
+              "blockPopups": true,
+              "allowIframe": true,
+              "headers": [
+                { "key": "Referer", "value": "https://vidsrc.sh/" },
+                { "key": "Origin", "value": "https://vidsrc.sh" }
               ],
               "headersRequired": true
             }
